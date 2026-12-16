@@ -138,7 +138,8 @@ const jsonLd = {
       mainEntity: faq.map((f) => ({
         '@type': 'Question',
         name: f.data.frage,
-        acceptedAnswer: { '@type': 'Answer', text: f.body?.trim() ?? '' },
+        // Markdown-Links für JSON-LD in reinen Text umwandeln: [Text](url) → Text
+        acceptedAnswer: { '@type': 'Answer', text: (f.body ?? '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').trim() },
       })),
     },
   ],
