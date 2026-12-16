@@ -1,0 +1,12 @@
+---
+import { site } from '../config/site';
+import { getEntry, render } from 'astro:content';
+import Text from '../layouts/Text.astro';
+
+const eintrag = await getEntry('rechtliches', 'impressum');
+if (!eintrag) throw new Error('Impressum fehlt');
+const { Content } = await render(eintrag);
+---
+<Text title={`Impressum | ${site.name}`} description={eintrag.data.description} heading={eintrag.data.title}>
+  <Content />
+</Text>
