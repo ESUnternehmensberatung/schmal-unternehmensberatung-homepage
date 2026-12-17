@@ -3,7 +3,7 @@ title: "DSGVO-konforme KI im Mittelstand: So geht es ohne Datenschutz-Risiko"
 description: "Datenschutz ist die größte Hürde für KI im Mittelstand. Welche Fragen Sie klären müssen, welche Werkzeuge sich eignen und wie Sie in sechs Schritten sicher starten."
 kategorie: fachartikel
 datum: 2026-12-17
-entwurf: true
+entwurf: false
 fragen:
   - frage: "Darf ich ChatGPT oder andere KI-Werkzeuge im Unternehmen DSGVO-konform nutzen?"
     antwort: "Ja, wenn Sie eine Geschäftsversion mit Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nutzen, der Anbieter Ihre Eingaben nicht zum Training verwendet und Sie klar regeln, welche Daten in das Werkzeug dürfen. Kostenlose Verbraucherversionen sind für Kunden- und Personaldaten ungeeignet."
