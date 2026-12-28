@@ -3,7 +3,7 @@ title: "Businessplan: Pflichtinhalte für Finanzierung und Förderung"
 description: "Was Bank, KfW, Agentur für Arbeit und Förderinstitute im Businessplan sehen wollen: die zehn Kapitel, der Finanzplan mit Rentabilität und Liquidität, die Anlagen und die häufigsten Fehler."
 kategorie: fachartikel
 datum: 2026-12-28
-entwurf: true
+entwurf: false
 fragen:
   - frage: "Welche Inhalte muss ein Businessplan für einen Kredit oder eine Förderung haben?"
     antwort: "Einen Textteil mit Zusammenfassung, Gründerperson, Geschäftsidee, Markt und Wettbewerb, Marketing, Organisation sowie Chancen und Risiken und einen Zahlenteil mit Investitions- und Kapitalbedarfsplan, Rentabilitätsvorschau über drei Jahre, Liquiditätsplan und Finanzierungsplan. Dazu kommen Anlagen wie Lebenslauf, Angebote und Mietvertragsentwurf."
